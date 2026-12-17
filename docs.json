@@ -5,6 +5,10 @@
   "navigation": { "tabs": [ { "tab": "Child", "pages": ["childpage"] } ] },
   "redirects": [
     { "source": "/../canary-escape", "destination": "https://example.com/mint33-escape" },
-    { "source": "/old-child", "destination": "/childpage" }
+    { "source": "/old-child", "destination": "/childpage" },
+    { "source": "/%2e%2e/canary-enc", "destination": "https://example.com/mint33-enc" },
+    { "source": "/dest-old", "destination": "/../canary-public" },
+    { "source": "/../../canary-double", "destination": "https://example.com/mint33-double" },
+    { "source": "/../canary-public", "destination": "https://example.com/mint33-shadow" }
   ]
 }
