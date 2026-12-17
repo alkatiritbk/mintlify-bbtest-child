@@ -1,0 +1,10 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "bbtest-child",
+  "navigation": { "tabs": [ { "tab": "Child", "pages": ["childpage"] } ] },
+  "redirects": [
+    { "source": "/../canary-escape", "destination": "https://example.com/mint33-escape" },
+    { "source": "/old-child", "destination": "/childpage" }
+  ]
+}
